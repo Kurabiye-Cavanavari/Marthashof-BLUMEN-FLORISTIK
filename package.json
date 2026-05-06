@@ -1,0 +1,11 @@
+{
+  "name": "marthashof-website",
+  "version": "1.0.0",
+  "description": "Static website for Blumen Floristik Marthashof — pure HTML/CSS/JS, no build needed.",
+  "private": true,
+  "scripts": {
+    "build": "echo \"Static site — nothing to build.\" && exit 0",
+    "start": "python3 -m http.server 3000",
+    "dev": "python3 -m http.server 3000"
+  }
+}
